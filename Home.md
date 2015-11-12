@@ -1,0 +1,64 @@
+Welcome to the charity wiki!
+
+Dashboard Page:
+* Goal
+* Amount donated so far, ytd
+* Tax deductions
+* List of current subscriptions
+* Sort options for subscriptions (default by amount so far)
+  * Amount donated so far
+  * Amount donated per transaction
+  * Alphabetical 
+  * Annually 
+* Rate of donations ex. 1$ per month
+
+Goal Dropdown:
+* Pie chart with budgeted donations
+* Meter/scale of progress
+* Edit goal (per year)
+
+Subscription List Dropdown:
+* Days left until next donation
+* Amount donated per transaction 
+* Options to view how much donated
+* Unsubscribe button
+
+Discover Page:
+* Search bar - by name
+* Top - by amount of subscribers
+* Categories
+* Places
+
+Charity Info Page:
+* Description about charity
+* Logo
+* Stats - how many people subscribed, money donated
+* Link to external website
+* Contact details
+* Button to subscribe 
+
+Subscription Process:
+* Click on subscribe button
+* Pop up box with text box for amount
+* Specify amount and frequency
+* Specify start and end date (later)
+* Notification option for when you make the donation
+
+Settings Page:
+* Basic info
+  * Username
+  * Name for tax receipt
+* Pay pal account
+
+
+Procrastination Challenge (Optional):
+* Donate the charity if you don't reach your goal
+* Way to track:
+  * Fitness (fitbit, nike)
+  * Essay writing (amount of words written)
+
+The Tech:
+* Android
+* Firebase
+* Elastic search
+
