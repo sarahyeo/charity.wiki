@@ -60,6 +60,9 @@ Procrastination Challenge (Optional):
   * Fitness (fitbit, nike)
   * Essay writing (amount of words written)
 
+Gamification (Optional)
+* BTW if you want to learn about gamification, I would recommend this gamification course from UPenn https://www.coursera.org/learn/gamification
+
 The Tech:
 * Android
 * Firebase
