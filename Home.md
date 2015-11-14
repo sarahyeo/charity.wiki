@@ -1,5 +1,8 @@
 Welcome to the charity wiki!
 
+Landing Page:
+* Sign in or Sign Up
+
 Dashboard Page:
 * Goal
 * Amount donated so far, ytd
