@@ -1,7 +1,7 @@
 Welcome to the charity wiki!
 
 Landing Page:
-* Sign in or Sign Up
+* Sign in or Sign Up (Secure Gateway and/or Mobile Application Security API's)
 
 Dashboard Page:
 * Goal
@@ -27,10 +27,11 @@ Subscription List Dropdown:
 * Unsubscribe button
 
 Discover Page:
-* Search bar - by name
+* Search bar - by name (use IBM's Retrieve and Rank API?)
 * Top - by amount of subscribers
 * Categories
 * Places
+* Recommended Charities (based on IBM's Concept Expansion / Concept Insights API's)
 
 Charity Info Page:
 * Description about charity
@@ -66,6 +67,6 @@ Gamification (Optional)
 The Tech:
 * Android
 * Firebase
-* Elastic search
+* Elastic search or Mobile Data (another Bluemix database solution)
 
 ** NOTE: In the user stories, "users" will refer to people who donate to charities, not the charities themselves. The charities will simply be referred to as "charities."
