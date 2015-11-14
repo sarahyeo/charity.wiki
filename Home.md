@@ -62,3 +62,4 @@ The Tech:
 * Firebase
 * Elastic search
 
+** NOTE: In the user stories, "users" will refer to people who donate to charities, not the charities themselves. The charities will simply be referred to as "charities."
